@@ -1,4 +1,3 @@
-# Coding Style 
 ## **Most important** 
 - all names and comments in **english**
 - **4 spaces** for indentation
