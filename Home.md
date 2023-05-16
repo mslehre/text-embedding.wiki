@@ -1,1 +1,1 @@
-Welcome to the text-embedding wiki!
+* [Coding-Style](../Coding-Style)
