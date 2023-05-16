@@ -3,7 +3,7 @@
 - **4 spaces** for indentation
 - easily readable and testable code
 - all **comments always  up-to-date**
-- all modules, classes, functions and methods have a **docstring in google style** (see below)
+- all modules, classes, functions and methods have a **docstring in google style** ([see below](#Docstrings))
 
 ## Python Code Layout
 ### Indentation:
