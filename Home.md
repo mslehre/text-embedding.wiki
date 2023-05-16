@@ -1,1 +1,1 @@
-* [Coding-Style](../Coding-Style)
+* [Coding-Style](../wiki/Coding-Style)
