@@ -12,9 +12,9 @@
 
 Example for argument list with correct indents:
 
-    def func(param1, param2,
-             param3, param4,
-             param5)
+    def func(param1: int, param2: int,
+             param3: float, param4: str,
+             param5: str)
 
 ### Imports:
 - always at the beginning after comments about the module
@@ -88,7 +88,7 @@ Example for block- and inline- comment:
 We are using docstring with google style, see [examples](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for explicit information.  
 For functions and class methods a docstring could look like this:     
 
-    def func(param1:int, param2:str) -> bool:
+    def func(param1: int, param2: str) -> bool:
         """Example function with types documented in the docstring.
 
         Args:
