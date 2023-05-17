@@ -4,7 +4,7 @@
 - easily readable and testable code
 - all **comments always  up-to-date**
 - all modules, classes, functions and methods have a **docstring in google style** ([see below](#Docstrings))
-- typing for functions, see [this page](https://docs.python.org/3/library/typing.html) for examples
+- [typing](https://docs.python.org/3/library/typing.html) for functions
 - see [PEP8](https://peps.python.org/pep-0008/) for explicit examples for this coding style
 
 ## Python Code Layout
