@@ -50,29 +50,10 @@ Example for spacing in different situations:
 
     func(matrix=A, axis=0)  # No spaces for argument assignments
     
-### Typing
+### Typing:
 - will add information here
 
-## Variable Names
-- **classes**: nouns (capital initial)
-- **functions**: verbs (small letters)
-- **variables**: as needed (small letters)
-- **constants**: as needed (all capital letters)
-- underscores allowed if needed
-- never use l (small L), O (captital o), I (capital i) as a single character name
-
-Example for names:
-
-    class Example:
-        """Docstring in google Style ..."""
-
-    def get_sum(param1, param2):
-        """Docstring in google Style ..."""
-        return param1 + param 2
-    
-    count_max = 19
-
-## Comments
+### Comments:
 - always **up-to-date**
 - each function gets docstring (see below)
 - block-comments: aligned with code, each line starts with '#' (also blank lines)
@@ -88,7 +69,7 @@ Example for block- and inline- comment:
 
     print('Hello world.')  # Inline-comment if needed
 
-## **Docstrings** 
+### **Docstrings**: 
 We are using docstring with google style, see [examples](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for explicit information.  
 For functions and class methods a docstring could look like this:     
 
@@ -111,6 +92,25 @@ Do not include the `self` parameter (for class methods) in the ``Args`` section.
 
  
 Please see [this page](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for docstrings for classes or more information. 
+
+## Variable Names
+- **classes**: nouns (capital initial)
+- **functions**: verbs (small letters)
+- **variables**: as needed (small letters)
+- **constants**: as needed (all capital letters)
+- underscores allowed if needed
+- never use l (small L), O (captital o), I (capital i) as a single character name
+
+Example for names:
+
+    class Example:
+        """Docstring in google Style ..."""
+
+    def get_sum(param1, param2):
+        """Docstring in google Style ..."""
+        return param1 + param 2
+    
+    count_max = 19
 
 ## Keep in Mind
 
