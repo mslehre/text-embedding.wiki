@@ -11,61 +11,73 @@
 We are using [PEP8](https://peps.python.org/pep-0008/) as a base for this python coding style.
 ## Indentation
 - 4 spaces for indentation
-- alignment of arguments if linebreaks in the argument list
+- alignment of arguments for line breaks in the argument list
 
-Example for argument list with correct indents:
-
-    def func(param1: int, param2: int,
-             param3: float, param4: str,
-             param5: str)
+```
+def func(param1: int, param2: int,
+         param3: float, param4: str,
+         param5: str) -> str:
+    # Code for function wit 4 spaces as indent
+```
 
 ## Imports
 - always at the beginning after comments about the module
 - new line for each import
+- grouped in the following order:
+    1. standard library imports
+    2. related third party imports
+    3. local application/library specific imports
 
-## Linebreaks
+```
+import os
+import sys
+import numpy as np
+from myclass import MyClass  # Own class
+```
+
+## Line breaks
 - blank  lines to structure the code in logic sections
 - avoid to many blank lines
-- linebreak before binary operators for long expressions
+- line break before binary operators for long expressions
 
-Exapmle for aligning operators and operants:
+```
+income = (gross_wages
+          + taxable_interest
+          + (dividends - qualified_dividends)
+          - ira_deduction
+          - student_loan_interest)
+```
 
-    income = (gross_wages
-              + taxable_interest
-              + (dividends - qualified_dividends)
-              - ira_deduction
-              - student_loan_interest)
-
-## Whitespacing
-- avoid unnecessary whitespaces
+## White spacing
+- avoid unnecessary white spaces
 - **no spaces** before commas, semicolons, colons, opening brackets for argument lists, slicing parameters
-- space before and after assignments (=, +=, ...), comparisons(==, !=, ...), booleans (and, or, not)
-- **but no spaces** around argument assignments in functions
+- **space around** assignments (=, +=, ...), comparisons(==, !=, ...), booleans (and, or, not)
+- but **no spaces** around argument assignments in functions
 
-Example for spacing in different situations:
+```
+A = [[1, 2, 3],
+     [4, 5, 6]]  # Align the lines after line break
 
-    A = [[1, 2, 3],
-         [4, 5, 6]]  # Align the lines after linebreak
+A[:,0] = A[:,1]  # No spaces around ',' in slicing brackets
 
-    A[:,0] = A[:,1]  # No spaces around ',' in slicing brackets
-
-    func(matrix=A, axis=0)  # No spaces for argument assignments
+func(matrix=A, axis=0)  # No spaces for argument assignments
+```
     
 ## Comments
 - always **up-to-date**
 - each function gets docstring (see below)
 - block-comments: aligned with code, each line starts with '#' (also blank lines)
-- inline-comments: at least 2 spaces apart from code, startig with '#' and a space   
+- inline-comments: at least 2 spaces apart from code, starting with '#' and a space   
 
-Example for block- and inline- comment: 
+```
+# Block-comment starts here.
+# 
+# Use blank lines for logic separation.
+# Also blank lines get the '#' at the start.
+# Block-comment ends here.
 
-    # Block-comment for entire code starts here.
-    # 
-    # Use blank lines for logic eperation.
-    # Also blank lines get the '#' at the start.
-    # Block-comment ends here.
-
-    print('Hello world.')  # Inline-comment if needed
+print('Hello world.')  # Inline-comment if needed
+```
 
 ## Variable Names
 - **classes**: nouns (capital initial)
@@ -73,7 +85,7 @@ Example for block- and inline- comment:
 - **variables**: as needed (small letters)
 - **constants**: as needed (all capital letters)
 - underscores allowed if needed
-- never use l (small L), O (captital o), I (capital i) as a single character name
+- never use l (small L), O (capital o), I (capital i) as a single character name
 
 Example for names:
 
@@ -87,11 +99,12 @@ Example for names:
     count_max = 19
 
 ## Docstrings 
-We are using docstring with google style, see [examples](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for explicit information.  
+We are using docstring with google style, please see [this page](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for explicit information. and more examples  
 For functions and class methods a docstring could look like this:     
 
-    def func(param1: int, param2: str) -> bool:
-        """Example function with types documented in the docstring.
+    def func(param1: str, param2: int) -> bool: 
+        """Example function with types documented in the docstring. 
+        Don`t forget the typing of the argument and return types.
 
         Args:
             param1 (str): The first parameter.
@@ -103,16 +116,15 @@ For functions and class methods a docstring could look like this:
         """
         return True if string(param1) + param2 > 0 else False
 1. first sentence to describe the function
-2. list of arguments with name, type and describtion
-3. list of returns with name, tape and description      
+2. list of arguments with name, type and description
+3. list of returns with name, tape and description
+      
 Do not include the self parameter (for class methods) in the Args section.  
 
- 
-Please see [this page](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for docstrings for classes or more information. 
 
 ## Typing
-- indicate the types of the arguments ("param_name: type") and returns ( -> type) for each function  
-- if more than one type possible: seperate types with '|'
+- indicate the types of the arguments and returns for each function  
+- if more than one type possible: separate types with ' | '
 - if no return: set return type to None: -> None
 
 Example for function with several possible types and no return value:
@@ -130,4 +142,4 @@ Please see [this page](https://docs.python.org/3/library/typing.html) for more i
 - no surprises in the code
 - one class has only one purpose
 - classes can be expanded, but not modified excessively
-- derived class extends base class without restrictions or changes, derived classes can be used insead of basis class
+- derived class extends base class without restrictions or changes, derived classes can be used instead of basis class
