@@ -31,7 +31,9 @@ def func(param1: int, param2: int,
 ```
 import os
 import sys
+
 import numpy as np
+
 from myclass import MyClass  # Own class
 ```
 
