@@ -78,7 +78,7 @@ Example for block- and inline- comment:
 
     # Block-comment for entire code starts here.
     # 
-    # Use blank lines for öogic eperation.
+    # Use blank lines for logic eperation.
     # Also blank lines get the '#' at the start.
     # Block-comment ends here.
 
@@ -88,7 +88,7 @@ Example for block- and inline- comment:
 We are using docstring with google style, see [examples](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for explicit information.  
 For functions and class methods a docstring could look like this:     
 
-    def func(param1, param2):
+    def func(param1:int, param2:str) -> bool:
         """Example function with types documented in the docstring.
 
         Args:
@@ -99,7 +99,7 @@ For functions and class methods a docstring could look like this:
             bool: The return value. True for success, False otherwise.
 
         """
-        return param1 + param2
+        return True if string(param1) + param2 > 0 else False
 1. first sentence to describe the function
 2. list of arguments with name, type and describtion
 3. list of returns with name, tape and description      
