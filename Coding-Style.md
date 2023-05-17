@@ -2,7 +2,7 @@
 - all names and comments in **english**
 - **4 spaces** for indentation
 - easily readable and testable code
-- all **comments always  up-to-date**
+- keep **comments up-to-date**
 - all modules, classes, functions and methods have a **docstring in google style** ([see below](#Docstrings))
 - [typing](https://docs.python.org/3/library/typing.html) for functions
 - [PEP8](https://peps.python.org/pep-0008/) as base for this python coding style
