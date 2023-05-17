@@ -17,7 +17,7 @@ We are using [PEP8](https://peps.python.org/pep-0008/) as a base for this python
 def func(param1: int, param2: int,
          param3: float, param4: str,
          param5: str) -> str:
-    # Code for function wit 4 spaces as indent
+    # Code for function with 4 spaces as indent
 ```
 
 ## Imports
@@ -125,7 +125,7 @@ Do not include the self parameter (for class methods) in the Args section.
 
 ## Typing
 - indicate the types of the arguments and returns for each function  
-- if more than one type possible: separate types with ' | '
+- if more than one type possible: separate types with ' | ' (only available for Version 3.10)
 - if no return: set return type to None: -> None
 
 Example for function with several possible types and no return value:
