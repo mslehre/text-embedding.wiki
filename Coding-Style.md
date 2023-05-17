@@ -1,4 +1,4 @@
-## **Most important** 
+# **Most important** 
 - all names and comments in **english**
 - **4 spaces** for indentation
 - easily readable and testable code
@@ -7,8 +7,8 @@
 - [typing](https://docs.python.org/3/library/typing.html) for functions
 - [PEP8](https://peps.python.org/pep-0008/) as base for this python coding style
 
-## Python Code Layout
-### Indentation:
+# Python Code Layout
+## Indentation
 - 4 spaces for indentation
 - alignment of arguments if linebreaks in the argument list
 
@@ -18,11 +18,11 @@ Example for argument list with correct indents:
              param3: float, param4: str,
              param5: str)
 
-### Imports:
+## Imports
 - always at the beginning after comments about the module
 - new line for each import
 
-### Linebreaks:
+## Linebreaks
 - blank  lines to structure the code in logic sections
 - avoid to many blank lines
 - linebreak before binary operators for long expressions
@@ -35,7 +35,7 @@ Exapmle for aligning operators and operants:
               - ira_deduction
               - student_loan_interest)
 
-### Whitespacing:
+## Whitespacing
 - avoid unnecessary whitespaces
 - **no spaces** before commas, semicolons, colons, opening brackets for argument lists, slicing parameters
 - space before and after assignments (=, +=, ...), comparisons(==, !=, ...), booleans (and, or, not)
@@ -50,7 +50,7 @@ Example for spacing in different situations:
 
     func(matrix=A, axis=0)  # No spaces for argument assignments
     
-### Comments:
+## Comments
 - always **up-to-date**
 - each function gets docstring (see below)
 - block-comments: aligned with code, each line starts with '#' (also blank lines)
@@ -66,7 +66,26 @@ Example for block- and inline- comment:
 
     print('Hello world.')  # Inline-comment if needed
 
-### **Docstrings**: 
+## Variable Names
+- **classes**: nouns (capital initial)
+- **functions**: verbs (small letters)
+- **variables**: as needed (small letters)
+- **constants**: as needed (all capital letters)
+- underscores allowed if needed
+- never use l (small L), O (captital o), I (capital i) as a single character name
+
+Example for names:
+
+    class Example:
+        """Docstring in google style ..."""
+
+    def get_sum(param1: int, param2: int) -> int:
+        """Docstring in google style ..."""
+        return param1 + param 2
+    
+    count_max = 19
+
+## Docstrings 
 We are using docstring with google style, see [examples](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for explicit information.  
 For functions and class methods a docstring could look like this:     
 
@@ -90,7 +109,7 @@ Do not include the self parameter (for class methods) in the Args section.
  
 Please see [this page](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for docstrings for classes or more information. 
 
-### Typing:
+## Typing
 - indicate the types of the arguments ("param_name: type") and returns ( -> type) for each function  
 - if more than one type possible: seperate types with '|'
 - if no return: set return type to None: -> None
@@ -104,27 +123,7 @@ Example for function with several possible types and no return value:
 
 Please see [this page](https://docs.python.org/3/library/typing.html) for more information on typing and type hints. 
 
-
-## Variable Names
-- **classes**: nouns (capital initial)
-- **functions**: verbs (small letters)
-- **variables**: as needed (small letters)
-- **constants**: as needed (all capital letters)
-- underscores allowed if needed
-- never use l (small L), O (captital o), I (capital i) as a single character name
-
-Example for names:
-
-    class Example:
-        """Docstring in google style ..."""
-
-    def get_sum(param1: int, param2: int) -> int:
-        """Docstring in google style ..."""
-        return param1 + param 2
-    
-    count_max = 19
-
-## Keep in Mind
+# Keep in Mind
 
 - no redundance
 - no surprises in the code
