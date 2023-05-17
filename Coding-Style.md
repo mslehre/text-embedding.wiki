@@ -9,6 +9,11 @@
 
 # Python Code Layout
 We are using [PEP8](https://peps.python.org/pep-0008/) as a base for this python coding style.
+
+## Line Length
+- maximum of 79 characters
+- e.g. set the ruler in VSCode
+
 ## Indentation
 - 4 spaces for indentation
 - alignment of arguments for line breaks in the argument list
