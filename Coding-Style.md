@@ -8,6 +8,7 @@
 - [PEP8](https://peps.python.org/pep-0008/) as base for this python coding style
 
 # Python Code Layout
+We are using [PEP8](https://peps.python.org/pep-0008/) as a base for this python coding style.
 ## Indentation
 - 4 spaces for indentation
 - alignment of arguments if linebreaks in the argument list
