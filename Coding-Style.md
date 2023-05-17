@@ -92,8 +92,8 @@ For functions and class methods a docstring could look like this:
         """Example function with types documented in the docstring.
 
         Args:
-            param1 (int): The first parameter.
-            param2 (str): The second parameter.
+            param1 (str): The first parameter.
+            param2 (int): The second parameter.
 
         Returns:
             bool: The return value. True for success, False otherwise.
