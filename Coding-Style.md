@@ -70,9 +70,8 @@ A[:, 0] = A[:, 1]
 
 func(matrix=A, axis=0)  # No spaces for argument assignments
 
-x = 1
-y = 2
-z = x+y - x*y  # Only spaces around the operator with lowest priority
+x = 3
+z = 2*x - x**2  # Only spaces around the operator with lowest priority
 ```
     
 ## Comments
