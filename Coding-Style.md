@@ -50,6 +50,8 @@ Example for spacing in different situations:
 
     func(matrix=A, axis=0)  # No spaces for argument assignments
     
+### Typing
+- will add information here
 
 ## Variable Names
 - **classes**: nouns (capital initial)
@@ -109,9 +111,6 @@ Do not include the `self` parameter (for class methods) in the ``Args`` section.
 
  
 Please see [this page](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for docstrings for classes or more information. 
-
-## Typing
-- will add information here
 
 ## Keep in Mind
 
