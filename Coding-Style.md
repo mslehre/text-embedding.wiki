@@ -5,7 +5,7 @@
 - all **comments always  up-to-date**
 - all modules, classes, functions and methods have a **docstring in google style** ([see below](#Docstrings))
 - [typing](https://docs.python.org/3/library/typing.html) for functions
-- [PEP8](https://peps.python.org/pep-0008/) as base for this coding style
+- [PEP8](https://peps.python.org/pep-0008/) as base for this python coding style
 
 ## Python Code Layout
 ### Indentation:
@@ -50,9 +50,6 @@ Example for spacing in different situations:
 
     func(matrix=A, axis=0)  # No spaces for argument assignments
     
-### Typing:
-- will add information here
-
 ### Comments:
 - always **up-to-date**
 - each function gets docstring (see below)
@@ -88,10 +85,17 @@ For functions and class methods a docstring could look like this:
 1. first sentence to describe the function
 2. list of arguments with name, type and describtion
 3. list of returns with name, tape and description      
-Do not include the `self` parameter (for class methods) in the ``Args`` section.  
+Do not include the self parameter (for class methods) in the Args section.  
 
  
 Please see [this page](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for docstrings for classes or more information. 
+
+### Typing:
+- indicate the types of the arguments ("param_name: type") and returns ( -> type) for each function  
+- see the example in [Indentation](#Indentation) or [Docstrings](#Docstrings)
+
+Please see [this page](https://docs.python.org/3/library/typing.html) for more information on typing and type hints. 
+
 
 ## Variable Names
 - **classes**: nouns (capital initial)
@@ -104,10 +108,10 @@ Please see [this page](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/e
 Example for names:
 
     class Example:
-        """Docstring in google Style ..."""
+        """Docstring in google style ..."""
 
-    def get_sum(param1, param2):
-        """Docstring in google Style ..."""
+    def get_sum(param1: int, param2: int) -> int:
+        """Docstring in google style ..."""
         return param1 + param 2
     
     count_max = 19
