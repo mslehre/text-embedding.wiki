@@ -114,7 +114,6 @@ For functions and class methods a docstring could look like this:
 
         Returns:
             bool: The return value. True for success, False otherwise.
-
         """
         return True if string(param1) + param2 > 0 else False
 1. first sentence to describe the function
