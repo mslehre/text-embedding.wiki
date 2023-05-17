@@ -92,7 +92,15 @@ Please see [this page](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/e
 
 ### Typing:
 - indicate the types of the arguments ("param_name: type") and returns ( -> type) for each function  
-- see the example in [Indentation](#Indentation) or [Docstrings](#Docstrings)
+- if more than one type possible: seperate types with '|'
+- if no return: set return type to None: -> None
+
+Example for function with several possible types and no return value:
+    
+    def print_sum(param1: int | float, param2: int | float) -> None:
+        """Docstring in google style ..."""
+        print(param1 + param2)
+     
 
 Please see [this page](https://docs.python.org/3/library/typing.html) for more information on typing and type hints. 
 
