@@ -59,15 +59,20 @@ income = (gross_wages
 - avoid unnecessary white spaces
 - **no spaces** before commas, semicolons, colons, opening brackets for argument lists, slicing parameters
 - **space around** assignments (=, +=, ...), comparisons(==, !=, ...), booleans (and, or, not)
+- if operators with different priorities, only add white space around the operators with the lowest priority
 - but **no spaces** around argument assignments in functions
 
 ```
 A = [[1, 2, 3],
      [4, 5, 6]]  # Align the lines after line break
 
-A[:,0] = A[:,1]  # No spaces around ',' in slicing brackets
+A[:, 0] = A[:, 1]  
 
 func(matrix=A, axis=0)  # No spaces for argument assignments
+
+x = 1
+y = 2
+z = x+y - x*y  # Only spaces around the operator with lowest priority
 ```
     
 ## Comments
@@ -87,11 +92,10 @@ print('Hello world.')  # Inline-comment if needed
 ```
 
 ## Variable Names
-- **classes**: nouns (capital initial)
-- **functions**: verbs (small letters)
-- **variables**: as needed (small letters)
-- **constants**: as needed (all capital letters)
-- underscores allowed if needed
+- **classes**: nouns (capital initial, CamelCase)
+- **functions**: verbs (small letters, snake_case)
+- **variables**: as needed (small letters, snake_case)
+- **constants**: as needed (all capital letters, underscores if needed)
 - never use l (small L), O (capital o), I (capital i) as a single character name
 
 Example for names:
