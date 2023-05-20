@@ -59,6 +59,7 @@ income = (gross_wages
 - avoid unnecessary white spaces
 - **no spaces** before commas, semicolons, colons, opening brackets for argument lists, slicing parameters
 - **space around** assignments (=, +=, ...), comparisons(==, !=, ...), booleans (and, or, not)
+- exception: **spaces around =** sign, if combination of an argument annotation with a default value
 - if operators with different priorities, only add white space around the operators with the lowest priority
 - but **no spaces** around argument assignments in functions
 
